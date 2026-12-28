@@ -174,12 +174,3 @@ docker compose up --build
 
 ---
 
-## Suggested 2-Minute Hackathon Demo Script
-
-1. **Priority Inbox (15s):** Show the 25 demo emails sorted by Urgent / Important / FYI / Promotions — highlight the one-line AI reason on every row.
-2. **Thread Summary + Action Board (25s):** Open `Re: Capstone Sprint 3 Demo` (3-message thread), toggle **Full thread (3)** summary, then jump to **Action Board** and check off a deadline.
-3. **Phishing + Prompt Injection Defense (30s):** Open *Dr. Arvind (Director Office)* gift-card scam (`demo-25`) — show the **98/100 Critical Risk** meter, inline red highlights, and the **Prompt Injection Blocked** badge where MailMind refused the email's hidden instruction!
-4. **Smart Reply Safety (15s):** Open CloudNova interview email (`demo-07`), switch between Professional / Friendly / Concise drafts, edit, and click Copy (**never sends automatically**).
-5. **Explain Simply + Telugu/Hindi (15s):** Open ApexBank tariff notice (`demo-13`), show the plain-English jargon decoder, then switch to **తెలుగు (Telugu)** or **हिन्दी (Hindi)**.
-6. **Brief Me & Ask My Inbox (20s):** Press `b` to play the 60-second spoken briefing, then press `a` and ask *"What deadlines do I have this week?"* to click straight into the cited source email.
-
