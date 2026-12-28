@@ -1,6 +1,5 @@
 # MailMind — Smart Email Reader
 
-> A polished, readable, hackathon-ready **Smart Email Bot** built with **React + Vite + Tailwind CSS**, **Python FastAPI**, **SQLite**, and the **Gemini API**.
 
 MailMind ships with a zero-login **Demo Mode** (25 realistic emails across college, internship, bank, spam, and phishing — including multi-message threads and a live prompt-injection test email) plus optional **Google OAuth read-only Gmail access** (`gmail.readonly`).
 
