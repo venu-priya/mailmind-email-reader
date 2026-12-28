@@ -1,0 +1,32 @@
+# Environments & secrets (NEVER commit!)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Google OAuth credentials & tokens (NEVER commit!)
+credentials.json
+backend/credentials.json
+token.json
+backend/token.json
+tokens/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

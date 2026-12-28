@@ -1,0 +1,2 @@
+"""MailMind FastAPI backend package."""
+
