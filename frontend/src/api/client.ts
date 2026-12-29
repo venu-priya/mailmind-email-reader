@@ -18,7 +18,7 @@ import type {
 } from "../types/mail";
 
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
-const AUTH_BASE = API_BASE || "http://localhost:8000";
+const AUTH_BASE = API_BASE || "https://mailmind-email-reader.onrender.com";
 
 async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
