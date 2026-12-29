@@ -17,7 +17,7 @@ import type {
   TranslateResponse,
 } from "../types/mail";
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "https://mailmind-email-reader.onrender.com").replace(/\/$/, "");
 const AUTH_BASE = API_BASE || "https://mailmind-email-reader.onrender.com";
 
 async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
