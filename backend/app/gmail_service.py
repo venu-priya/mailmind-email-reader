@@ -85,8 +85,15 @@ class OAuthTokenExchangeError(RuntimeError):
 
 
 def _effective_redirect_uri() -> str:
-    # Always exact literal localhost URL — never https, never 127.0.0.1, never trailing slash.
-    return OAUTH_REDIRECT_URI
+    raw = (
+        os.getenv("GOOGLE_REDIRECT_URI")
+        or get_settings().google_redirect_uri
+        or OAUTH_REDIRECT_URI
+    )
+    cleaned = raw.strip()
+    if len(cleaned) >= 2 and cleaned[0] == cleaned[-1] and cleaned[0] in ('"', "'"):
+        cleaned = cleaned[1:-1].strip()
+    return cleaned.rstrip("/") or OAUTH_REDIRECT_URI
 
 
 def _hash_code(code: str) -> str:
